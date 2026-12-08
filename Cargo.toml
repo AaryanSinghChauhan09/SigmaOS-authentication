@@ -13,3 +13,7 @@ path = "src/lib.rs"
 thiserror = "1"
 
 [dev-dependencies]
+
+[[bin]]
+name = "sigmaos-authentication"
+path = "src/main.rs"

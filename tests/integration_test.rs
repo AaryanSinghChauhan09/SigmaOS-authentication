@@ -1,30 +1,22 @@
-use authentication::Component;
+use authentication::{audit, parse_service, Control, PamType};
 
 #[test]
-fn test_component_lifecycle_aaa() {
-    let mut c = Component::new();
-    assert!(!c.is_ready());
-    c.init().unwrap();
-    assert!(c.is_ready());
+fn parses_and_audits_stack() {
+    let rules = parse_service(
+        "auth required pam_unix.so nullok\nauth requisite pam_deny.so\n\
+         account required pam_unix.so\nsession optional pam_systemd.so\n",
+        "sudo",
+    );
+    assert_eq!(rules.len(), 4);
+    assert_eq!(rules[0].pam_type, PamType::Auth);
+    assert_eq!(rules[0].control, Control::Required);
+    let findings = audit(&rules);
+    assert!(findings.iter().any(|f| f.contains("faillock")));
 }
 
 #[test]
-fn test_run_requires_init_aaa() {
-    let c = Component::new();
-    assert!(c.run().is_err());
-}
-
-#[test]
-fn test_run_after_init_aaa() {
-    let mut c = Component::new();
-    c.init().unwrap();
-    assert!(c.run().is_ok());
-}
-
-#[test]
-fn test_reset_then_run_fails_aaa() {
-    let mut c = Component::new();
-    c.init().unwrap();
-    c.reset();
-    assert!(c.run().is_err());
+fn weak_stack_flagged() {
+    let rules = parse_service("auth optional pam_permit.so\n", "bad");
+    let findings = audit(&rules);
+    assert!(findings.iter().any(|f| f.contains("no unix/deny")));
 }
