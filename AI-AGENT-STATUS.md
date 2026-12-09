@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-authentication
 - **Description:** No GitHub description is set; component scope remains unclassified.
-- **Implementation:** Rust crate — 1 source file(s), ~84 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~312 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: mark consolidated into SigmaOS-auth-agents (stub removal) (31 hours ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** Implement authentication (PAM stack parser + audit) (51 seconds ago)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+Inspired by: Inspired by Linux-PAM and 
 
 Fleet-wide rules (apply to every change in this repo):
 
