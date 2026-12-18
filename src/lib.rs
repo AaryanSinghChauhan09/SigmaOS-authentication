@@ -1,10 +1,12 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
 //! SigmaOS-authentication — PAM stack parser and policy audit.
 //!
 //! Parses /etc/pam.d/<service> files: type/control/module/args lines,
 //! @include/@substack resolution, and advanced [success=N ...]
 //! control syntax. Audits stacks for missing modules, weak
-//! ordering, and faillock coverage. Inspired by Linux-PAM and
-//! Debian pam-auth-update conventions.
+//! ordering, and faillock coverage.
 
 use std::collections::BTreeMap;
 use std::path::Path;
