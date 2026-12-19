@@ -1,6 +1,6 @@
 ---
 name: sigmaos-authentication-maintenance
-description: Maintain SigmaOS-authentication (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-authentication (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-authentication Maintenance & Parity Skill
