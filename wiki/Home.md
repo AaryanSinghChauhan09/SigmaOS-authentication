@@ -1,6 +1,6 @@
 # SigmaOS-authentication
 
-No GitHub description is set; component scope remains unclassified.
+Consolidated into SigmaOS-auth-agents (archived duplicate).
 
 ## Overview
 
