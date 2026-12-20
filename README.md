@@ -1,6 +1,6 @@
 # SigmaOS-authentication
 
-No GitHub description is set; component scope remains unclassified.
+PAM stack parser and policy audit.
 
 - **Category:** Security
 - **Engine:** security
