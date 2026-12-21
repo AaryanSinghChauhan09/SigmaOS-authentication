@@ -7,7 +7,7 @@ description = "Consolidated into SigmaOS-auth-agents (archived duplicate)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-authentication"]
 depends_on = []
 
 [maturity]
