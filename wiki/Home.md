@@ -4,7 +4,7 @@ Consolidated into SigmaOS-auth-agents (archived duplicate).
 
 ## Overview
 
-`SigmaOS-authentication` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-authentication` — Consolidated into SigmaOS-auth-agents (archived duplicate). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
