@@ -4,7 +4,7 @@ Consolidated into SigmaOS-auth-agents (archived duplicate)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-authentication`
 - **Maturity:** Implemented
 - **Language:** rust
 
