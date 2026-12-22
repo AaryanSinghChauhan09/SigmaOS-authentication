@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Consolidated into SigmaOS-auth-agents (archived duplicate).
+- **Description:** Consolidated into SigmaOS-auth-agents (archived duplicate)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-authentication` · Version `0.1.0` · Kind `security` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
